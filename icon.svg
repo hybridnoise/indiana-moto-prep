@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#09090b"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="#ff6b00" stroke-width="16"/>
+  <text x="256" y="190" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-weight="900" font-size="76" fill="#ff6b00">OUTLAW</text>
+  <text x="256" y="290" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-weight="900" font-size="68" fill="#ffffff">PREACHER</text>
+  <rect x="116" y="348" width="280" height="54" rx="27" fill="#ff6b00"/>
+  <text x="256" y="385" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-weight="900" font-size="28" fill="#09090b">IN MOTO PREP</text>
+</svg>
