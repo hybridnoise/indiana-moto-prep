@@ -1,11 +1,11 @@
 {
-  "name": "IN Moto Prep — Indiana BMV Motorcycle Test",
-  "short_name": "IN Moto Prep",
+  "name": "The Outlaw Preacher — IN Moto Prep",
+  "short_name": "Outlaw Moto",
   "description": "Study for the Indiana BMV Motorcycle Endorsement Knowledge Exam offline on iPhone.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#0b1020",
-  "theme_color": "#0b1020",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
   "orientation": "portrait",
   "icons": [
     {

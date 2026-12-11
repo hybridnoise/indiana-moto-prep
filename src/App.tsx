@@ -285,7 +285,7 @@ export default function App() {
 
         <div className="card" style={{ textAlign: 'center', padding: '24px 18px' }}>
           <div style={{ marginBottom: 10 }}>
-            <Award size={48} color={passed ? '#10b981' : '#f5b700'} />
+            <Award size={48} color={passed ? '#10b981' : '#ff6b00'} />
           </div>
           <div className="readiness-pct" style={{ color: passed ? 'var(--green)' : 'var(--gold)' }}>
             {scorePct}%
@@ -293,9 +293,9 @@ export default function App() {
           <p style={{ margin: '8px 0 4px', fontSize: 18, fontWeight: 800 }}>
             {view.isExam
               ? passed
-                ? 'PASSED! (Indiana BMV bar is 80%)'
-                : 'Not Yet — BMV Requires 80%+'
-              : 'Session Complete!'}
+                ? 'PASSED, OUTLAW PREACHER! (BMV bar: 80%)'
+                : 'Keep Grinding, Outlaw Preacher — BMV Needs 80%+'
+              : 'Session Complete, Outlaw Preacher!'}
           </p>
           <p style={{ margin: 0, color: 'var(--muted)', fontSize: 14 }}>
             {view.correct} of {view.total} correct
@@ -326,10 +326,10 @@ export default function App() {
     <div className="app-shell">
       <header className="top-bar">
         <div className="brand">
-          <div className="brand-badge">IN</div>
+          <div className="brand-badge">OP</div>
           <div>
-            <h1 className="brand-title">IN Moto Prep</h1>
-            <p className="brand-sub">Indiana BMV 21st Ed. Manual</p>
+            <h1 className="brand-title">The Outlaw Preacher</h1>
+            <p className="brand-sub">Indiana BMV Motorcycle Prep • 21st Ed.</p>
           </div>
         </div>
         <button className="btn btn-ghost" onClick={handleReset} title="Reset progress">
@@ -404,7 +404,7 @@ export default function App() {
               Focuses on unseen &amp; missed questions. Mistakes auto-repeat until mastered.
             </p>
           </div>
-          <ChevronRight size={20} color="#f5b700" />
+          <ChevronRight size={20} color="#ff6b00" />
         </button>
 
         <button
@@ -435,7 +435,7 @@ export default function App() {
         >
           <div>
             <p className="mode-title">
-              <Zap size={15} style={{ verticalAlign: '-2px', marginRight: 6, color: '#38bdf8' }} />
+              <Zap size={15} style={{ verticalAlign: '-2px', marginRight: 6, color: '#ff6b00' }} />
               Official Checks &amp; IN Numbers ({officialAndNumbers.length} Qs)
             </p>
             <p className="mode-desc">
