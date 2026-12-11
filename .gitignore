@@ -1,0 +1,5 @@
+node_modules/
+dist/
+scripts/indiana-moto-manual.pdf
+scripts/manual.txt
+.DS_Store
